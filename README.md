@@ -1,4 +1,22 @@
-# Welcome to your Expo app 👋
+# PDelite
+
+A modern mobile application built with Expo and React Native.
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18 or later)
+- npm or yarn
+- Expo CLI
+- iOS Simulator (for iOS development)
+- Android Studio/Emulator (for Android development)
+
+### Installation
+
+1. Clone the repository:
+```bash
+   git clone https://github.com/yourusername/PDelite.git
+   cd PDelite
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
